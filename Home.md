@@ -12,3 +12,5 @@ Currently in Tviews:
 **libtcommon**
 - VSSMA: very simple simple mobile average
 - TTimer: timer class (build using Message and Handler)
+
+Try: just get the code and open in Android Studio.
