@@ -8,3 +8,7 @@ Currenty in Tviews:
 **libtviews**
 - TGraph is a custom a view for drawing a graphic or a function in a plane. 
 - TSignal: the entity that TGraph can draw
+
+**libtcommon**
+- VSSMA: very simple simple mobile average
+- TTimer: timer class (build using Message and Handler)
