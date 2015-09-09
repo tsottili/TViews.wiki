@@ -10,7 +10,7 @@ Currently in Tviews:
 - TSignal: the entity that TGraph can draw
 
 **libtcommon**
-- VSSMA: very simple simple mobile average
+- VSSMA: very simple simple moving average
 - TTimer: timer class (build using Message and Handler)
 
 Try: just get the code and open in Android Studio.
