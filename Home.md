@@ -4,10 +4,12 @@ Currently in Tviews:
 
 **TViews (app):**
 - simple test app for the views in libtviews
+- tests list (just one for now...) is powered by TEasyAdapter
 
 **libtviews**
-- TGraph is a custom a view for drawing a graphic or a function in a plane. 
+- TGraph:  a custom a view for drawing a graphic or a function in a plane. 
 - TSignal: the entity that TGraph can draw
+- TEasyAdapter: easy adapter for ListViews 
 
 **libtcommon**
 - VSSMA: very simple simple moving average
