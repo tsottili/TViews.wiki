@@ -9,7 +9,7 @@ Currently in Tviews:
 **libtviews**
 - TGraph:  a custom a view for drawing a graphic or a function in a plane. 
 - TSignal: the entity that TGraph can draw
-- TEasyAdapter: easy adapter for ListViews 
+- [TEasyAdapter](TEasyAdapter): easy adapter for ListViews 
 
 **libtcommon**
 - VSSMA: very simple simple moving average
