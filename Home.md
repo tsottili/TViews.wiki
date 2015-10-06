@@ -7,9 +7,13 @@ Currently in Tviews:
 - tests list (just one for now...) is powered by TEasyAdapter
 
 **libtviews**
-- TGraph:  a custom a view for drawing a graphic or a function in a plane. 
+- TGraph: a custom a view for drawing a graphic or a function in a plane. 
 - TSignal: the entity that TGraph can draw
 - [TEasyAdapter](TEasyAdapter): easy adapter for ListViews 
+
+**libtgviews**
+- [TGView](TGView): a specialization of SurfaceView with some subitem to be drawn on. 
+
 
 **libtcommon**
 - VSSMA: very simple simple moving average
